@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCycle | თანამედროვე ეკო-მაღაზია</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Tech<span>Cycle</span></div>
+        <nav>
+            <a href="index.html">მთავარი</a>
+            <a href="#catalog">კატალოგი</a>
+            <a href="#" id="trade-in-btn">ჩააბარე ტექნიკა</a>
+            <button id="login-btn" class="btn-primary">შესვლა</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>მიეცი ტექნიკას მეორე შანსი</h1>
+            <p>დაზოგე შენი ბიუჯეტი და ბუნება ჩვენს შემოწმებულ, მეორად ტექნიკასთან ერთად.</p>
+            <a href="#catalog" class="btn-secondary">აღმოაჩინე პროდუქტები</a>
+        </div>
+    </section>
+
+    <section id="catalog" class="products-container">
+        <div class="section-header">
+            <h2>ახალი დამატებული</h2>
+            <p>შემოწმებული და გარანტირებული</p>
+        </div>
+        <div id="product-grid" class="grid">
+            </div>
+    </section>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>სისტემაში შესვლა</h2>
+            <input type="email" placeholder="ელ-ფოსტა" class="input-field">
+            <input type="password" placeholder="პაროლი" class="input-field">
+            <button class="btn-primary full-width" onclick="alert('ავტორიზაცია წარმატებულია!')">შესვლა</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <div id="trade-in-modal" class="modal">
+        <div class="modal-content" style="width: 400px;">
+            <span class="close-trade-in-btn close-btn">&times;</span>
+            <h2>ტექნიკის ჩაბარება</h2>
+            <p style="margin-bottom: 20px; font-size: 14px; color: #64748b;">შეავსეთ მონაცემები და თქვენი ნივთი მომენტალურად განთავსდება კატალოგში.</p>
+            
+            <form id="trade-in-form">
+                <input type="text" id="trade-title" placeholder="რას აბარებ? (მაგ. iPhone 13)" class="input-field" required>
+                
+                <input type="number" id="trade-price" placeholder="სასურველი ფასი (₾)" class="input-field" required>
+                
+                <select id="trade-condition" class="input-field" required style="background-color: white; cursor: pointer;">
+                    <option value="" disabled selected>აირჩიე მდგომარეობა</option>
+                    <option value="ახალივით">ახალივით</option>
+                    <option value="მეორადი">მეორადი</option>
+                    <option value="ნაწილებად">ნაწილებად</option>
+                </select>
+                
+                <input type="url" id="trade-image" placeholder="სურათის ლინკი (URL)" class="input-field" required>
+                
+                <button type="submit" class="btn-primary full-width" style="margin-top: 20px;">კატალოგში დამატება</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

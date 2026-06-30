@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>პროდუქტის დეტალები | TechCycle</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray">
+
+    <header>
+        <div class="logo">Tech<span>Cycle</span></div>
+        <nav>
+            <a href="index.html">მთავარი</a>
+            <a href="index.html#catalog">კატალოგი</a>
+        </nav>
+    </header>
+
+    <div class="product-container">
+        
+        <div class="product-gallery-specs">
+            <div class="main-image-box">
+                <img id="detail-image" src="" alt="პროდუქტის სურათი">
+            </div>
+
+            <div class="specs-grid">
+                <div class="spec-card">
+                    <span class="spec-title">OS (სისტემა)</span>
+                    <span class="spec-value" id="detail-os">იტვირთება...</span>
+                </div>
+                <div class="spec-card">
+                    <span class="spec-title">ეკრანი</span>
+                    <span class="spec-value" id="detail-display">იტვირთება...</span>
+                </div>
+                <div class="spec-card">
+                    <span class="spec-title">კამერა / სხვა</span>
+                    <span class="spec-value" id="detail-camera">იტვირთება...</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-details">
+            <h1 class="product-title" id="detail-title">პროდუქტი იტვირთება...</h1>
+            
+            <div class="price-section">
+                <span class="current-price" id="detail-price">₾0</span>
+            </div>
+
+            <div class="info-list">
+                <p>🚚 მიწოდება: 1-2 სამუშაო დღე</p>
+                <p>🛡️ გარანტია: 2 წელი</p>
+                <p>🏢 საწყობი: თბილისი</p>
+            </div>
+
+            <div class="options-section">
+                <h3>მეხსიერება</h3>
+                <div class="options-flex">
+                    <button class="option-btn active">128GB</button>
+                    <button class="option-btn">256GB</button>
+                </div>
+            </div>
+
+            <div class="category-banner" id="detail-condition">
+                მდგომარეობა: იტვირთება...
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn-cart">კალათში</button>
+                <button class="btn-buy" onclick="alert('მადლობა ყიდვისთვის!')">ყიდვა</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="product.js"></script>
+</body>
+</html>
